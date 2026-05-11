@@ -371,7 +371,7 @@ else:
     print("\nComentariu neutru.")
     print("Nu au fost detectate cuvinte cu sentiment clar.")"""
 
-"Ex.7"
+"""Ex.7"
 
 import time
 
@@ -490,4 +490,4 @@ while not cont_blocat:
         print("  CONTUL A FOST BLOCAT AUTOMAT!")
         print("=" * 55)
         cont_blocat = True
-        afiseaza_raport(tranzactii)
+        afiseaza_raport(tranzactii)"""
